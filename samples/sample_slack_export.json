@@ -1,0 +1,15 @@
+[
+  {
+    "type": "message",
+    "user": "U01SYNTH01",
+    "text": "Synthetic sample message: confirming Q3 overtime hours logged in #eng-ops.",
+    "ts": "1773321000.000100"
+  },
+  {
+    "type": "message",
+    "user": "U01SYNTH02",
+    "text": "Confirmed in thread. 18.5 hours verified for March sprint.",
+    "ts": "1773321420.000200",
+    "thread_ts": "1773321000.000100"
+  }
+]

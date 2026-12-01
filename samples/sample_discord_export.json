@@ -1,0 +1,18 @@
+{
+  "guild": { "id": "100000000000000001", "name": "Synthetic Project Server" },
+  "channel": { "id": "200000000000000001", "name": "contract-delivery" },
+  "messages": [
+    {
+      "id": "300000000000000001",
+      "timestamp": "2026-03-12T13:10:00+00:00",
+      "author": { "id": "400000000000000001", "name": "alex_client" },
+      "content": "Synthetic sample: Milestone 2 deliverables accepted in full."
+    },
+    {
+      "id": "300000000000000002",
+      "timestamp": "2026-03-12T13:15:30+00:00",
+      "author": { "id": "400000000000000002", "name": "morgan_contractor" },
+      "content": "Thank you — invoice #1042 issued per agreed schedule."
+    }
+  ]
+}
